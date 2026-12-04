@@ -6,7 +6,6 @@ use Omeka\Api\Exception\NotFoundException;
 use Omeka\Api\Representation\AbstractEntityRepresentation;
 use Omeka\Module\Manager as ModuleManager;
 use Laminas\Form\Form;
-use Laminas\Http\PhpEnvironment\RemoteAddress;
 
 class CollectingFormRepresentation extends AbstractEntityRepresentation
 {
@@ -256,7 +255,6 @@ class CollectingFormRepresentation extends AbstractEntityRepresentation
             }
         }
 
-        $settings = $this->getServiceLocator()->get('Omeka\Settings');
         $siteSettings = $this->getServiceLocator()->get('Omeka\Settings\Site');
         $translator = $this->getServiceLocator()->get('MvcTranslator');
 
@@ -310,18 +308,12 @@ class CollectingFormRepresentation extends AbstractEntityRepresentation
             ]);
         }
 
-        // Add reCAPTCHA protection if keys are provided in global settings.
-        $siteKey = $settings->get('recaptcha_site_key');
-        $secretKey = $settings->get('recaptcha_secret_key');
-        if ($siteKey && $secretKey) {
-            $element = $this->getServiceLocator()
-                ->get('FormElementManager')
-                ->get('Omeka\Form\Element\Recaptcha', [
-                    'site_key' => $siteKey,
-                    'secret_key' => $secretKey,
-                    'remote_ip' => (new RemoteAddress)->getIpAddress(),
-                ]);
-            $form->add($element);
+        // Add CAPTCHA protection if a provider is selected and configured in
+        // global settings. Get the element from the FormElementManager, since
+        // this form is not created by it.
+        $services = $this->getServiceLocator();
+        if ($services->get('Omeka\CaptchaManager')->getActive()) {
+            $form->add($services->get('FormElementManager')->get('Omeka\Form\Element\Captcha'));
         }
 
         $form->add([
