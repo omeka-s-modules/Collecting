@@ -1,0 +1,589 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 17:01-0500\n"
+"PO-Revision-Date: 2017-09-14 20:14+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: Module.php:362
+msgid "Click here to view the collected data."
+msgstr "Kliknutím sem zobrazíte shromážděná data."
+
+#: src/Api/Representation/CollectingFormRepresentation.php:298
+#, php-format
+msgid "I accept the %s"
+msgstr "Přijímám %s"
+
+#: src/Api/Representation/CollectingFormRepresentation.php:301
+msgid "Terms of Service"
+msgstr "Podmínky použití"
+
+#: src/Api/Representation/CollectingInputRepresentation.php:74
+#: src/Api/Representation/CollectingItemRepresentation.php:125
+#: src/Api/Representation/CollectingItemRepresentation.php:140
+msgid "[private]"
+msgstr "[soukromé]"
+
+#: src/Api/Representation/CollectingInputRepresentation.php:81
+msgid "[unknown item]"
+msgstr "[neznámá položka]"
+
+#: src/Controller/Site/IndexController.php:331
+msgid "Thank you for your submission"
+msgstr "Děkujeme za váš příspěvek"
+
+#: src/Controller/Site/IndexController.php:381
+msgid "Collecting submission notification"
+msgstr "Oznámení o odeslání sběrného formuláře"
+
+#: view/collecting/site-admin/form/form.phtml:9
+#, php-format
+msgid "Edit collecting form: “%s”"
+msgstr "Upravit sběrný formulář: „%s“"
+
+#: view/collecting/site-admin/form/form.phtml:10
+msgid "Add collecting form"
+msgstr "Přidat sběrný formulář"
+
+#: view/collecting/site-admin/form/form.phtml:33
+msgid "Undo delete"
+msgstr "Zrušit smazání"
+
+#: view/collecting/site-admin/form/form.phtml:53
+#: view/collecting/site-admin/form/show.phtml:42
+msgid "Prompts"
+msgstr "Výzvy"
+
+#: view/collecting/site-admin/form/form.phtml:55
+msgid "Add prompt"
+msgstr "Přidat výzvu"
+
+#: view/collecting/site-admin/form/form.phtml:75
+#: view/common/collecting-item-section.phtml:10
+msgid "Prompt"
+msgstr "Výzva"
+
+#: view/collecting/site-admin/form/form.phtml:78
+msgid "Prompt type"
+msgstr "Typ výzvy"
+
+#: view/collecting/site-admin/form/form.phtml:80
+msgid "Select a prompt type"
+msgstr "Vyberte typ výzvy"
+
+#: view/collecting/site-admin/form/form.phtml:95
+msgid "Select a media type"
+msgstr "Vyberte typ média"
+
+#: view/collecting/site-admin/form/form.phtml:103
+msgid "Prompt text"
+msgstr "Text výzvy"
+
+#: view/collecting/site-admin/form/form.phtml:108
+msgid "Input type"
+msgstr "Typ vstupu"
+
+#: view/collecting/site-admin/form/form.phtml:110
+msgid "Select an input type"
+msgstr "Vyberte typ vstupu"
+
+#: view/collecting/site-admin/form/form.phtml:114
+msgid "(unavailable)"
+msgstr "(nedostupné)"
+
+#: view/collecting/site-admin/form/form.phtml:122
+msgid "Select menu options"
+msgstr "Možnosti rozbalovací nabídky"
+
+#: view/collecting/site-admin/form/form.phtml:127
+msgid "Filter query"
+msgstr "Dotaz filtru"
+
+#: view/collecting/site-admin/form/form.phtml:127
+msgid "Filter resources by entering an advanced search URL query string."
+msgstr ""
+"Filtrujte zdroje zadáním řetězce URL dotazu z pokročilého vyhledávání."
+
+#: view/collecting/site-admin/form/form.phtml:134
+msgid "Custom vocab"
+msgstr "Vlastní slovník"
+
+#: view/collecting/site-admin/form/form.phtml:136
+msgid "Select a custom vocab"
+msgstr "Vyberte vlastní slovník"
+
+#: view/collecting/site-admin/form/form.phtml:149
+msgid "Add changes"
+msgstr "Použít změny"
+
+#: view/collecting/site-admin/form/index.phtml:2
+msgid "Collecting Forms"
+msgstr "Sběrné formuláře"
+
+#: view/collecting/site-admin/form/index.phtml:7
+msgid "Add new form"
+msgstr "Přidat nový formulář"
+
+#: view/collecting/site-admin/form/index.phtml:55
+#: view/common/block-layout/collecting-block-form.phtml:5
+msgid "This site has no collecting forms."
+msgstr "Tento web nemá žádné sběrné formuláře."
+
+#: view/collecting/site-admin/form/show.phtml:3
+#: view/collecting/site-admin/item/index.phtml:3
+#, php-format
+msgid "Collecting Form: “%s”"
+msgstr "Sběrný formulář: „%s“"
+
+#: view/collecting/site-admin/form/show.phtml:6
+#: view/collecting/site-admin/form/show.phtml:8
+msgid "[none]"
+msgstr "[žádné]"
+
+#: view/collecting/site-admin/form/show.phtml:14
+msgid "Edit form"
+msgstr "Upravit formulář"
+
+#: view/collecting/site-admin/form/show.phtml:19
+#: view/collecting/site-admin/item/index.phtml:7
+msgid "Back to collecting forms list"
+msgstr "Zpět na seznam sběrných formulářů"
+
+#: view/collecting/site-admin/form/show.phtml:32
+msgid "Anonymity Type"
+msgstr "Typ anonymity"
+
+#: view/collecting/site-admin/form/show.phtml:67
+msgid "This form has no prompts."
+msgstr "Tento formulář nemá žádné výzvy."
+
+#: view/collecting/site-admin/item/index.phtml:16
+#: view/collecting/site-admin/item/index.phtml:77
+msgid "Needs review"
+msgstr "Vyžaduje kontrolu"
+
+#: view/collecting/site-admin/item/index.phtml:17
+msgid "Reviewed: public"
+msgstr "Zkontrolováno: veřejné"
+
+#: view/collecting/site-admin/item/index.phtml:18
+msgid "Reviewed: private"
+msgstr "Zkontrolováno: soukromé"
+
+#: view/collecting/site-admin/item/index.phtml:29
+#: view/collecting/site-admin/item/index.phtml:77
+msgid "Reviewed"
+msgstr "Zkontrolováno"
+
+#: view/collecting/site-admin/item/index.phtml:42
+msgid "Update statuses"
+msgstr "Aktualizovat stavy"
+
+#: view/collecting/site-admin/item/index.phtml:51
+msgid "Reviewed By"
+msgstr "Zkontroloval"
+
+#: view/collecting/site-admin/item/index.phtml:72
+msgid "[not reviewed]"
+msgstr "[nezkontrolováno]"
+
+#: view/collecting/site-admin/item/index.phtml:97
+msgid "No items found."
+msgstr "Nebyly nalezeny žádné položky."
+
+#: view/collecting/site-admin/item/show-details.phtml:16
+#: view/common/collecting-item-section.phtml:36
+msgid "User name"
+msgstr "Jméno uživatele"
+
+#: view/collecting/site-admin/item/show-details.phtml:19
+#: view/collecting/site-admin/item/show-details.phtml:26
+#: view/collecting/site-admin/item/show-details.phtml:33
+#: view/common/collecting-item-section.phtml:39
+#: view/common/collecting-item-section.phtml:46
+#: view/common/collecting-item-section.phtml:53
+msgid "[not asked]"
+msgstr "[nedotazováno]"
+
+#: view/collecting/site-admin/item/show-details.phtml:23
+#: view/common/collecting-item-section.phtml:43
+msgid "User email"
+msgstr "E-mail uživatele"
+
+#: view/collecting/site-admin/item/show-details.phtml:30
+#: view/common/collecting-item-section.phtml:50
+msgid "Anonymous?"
+msgstr "Anonymní?"
+
+#: view/collecting/site/index/item-show.phtml:2
+#, php-format
+msgid "Collected Item: “%s”"
+msgstr "Shromážděná položka: „%s“"
+
+#: view/collecting/site/index/item-show.phtml:5
+msgid "Click here to view the corresponding item."
+msgstr "Kliknutím sem zobrazíte odpovídající položku."
+
+#: view/collecting/site/index/success.phtml:5
+msgid "Form successfully submitted!"
+msgstr "Formulář byl úspěšně odeslán!"
+
+#: view/common/block-layout/collecting-block-form.phtml:2
+msgid "Select which collecting forms the user can complete:"
+msgstr "Vyberte, které sběrné formuláře může uživatel vyplnit:"
+
+#: view/common/block-layout/collecting-block-multiple.phtml:3
+msgid "Select a form..."
+msgstr "Vyberte formulář..."
+
+#: view/common/collecting-item-citation.phtml:6
+msgid "[anonymous user]"
+msgstr "[anonymní uživatel]"
+
+#: view/common/collecting-item-citation.phtml:9
+#, php-format
+msgid ""
+"This item was submitted on %s by %s using the form “%s” on the site “%s”: %s"
+msgstr ""
+"Tato položka byla odeslána dne %s uživatelem %s prostřednictvím formuláře "
+"„%s“ na webu „%s“: %s"
+
+#: view/common/collecting-item-section.phtml:3
+msgid "Collected Inputs"
+msgstr "Shromážděné vstupy"
+
+#: view/common/collecting-item-section.phtml:11
+msgid "User Input"
+msgstr "Uživatelský vstup"
+
+#: view/common/collecting-item-section.phtml:33
+msgid "User Information"
+msgstr "Informace o uživateli"
+
+#: view/common/collecting-item-section.phtml:62
+msgid "Public citation"
+msgstr "Veřejná citace"
+
+#: src/Api/Representation/CollectingFormRepresentation.php:163
+#: src/Api/Representation/CollectingFormRepresentation.php:170
+#: src/Api/Representation/CollectingFormRepresentation.php:188
+msgid "Please choose one..."
+msgstr "Vyberte prosím jednu možnost..."
+
+#: src/Api/Representation/CollectingFormRepresentation.php:267
+msgid "I want to submit anonymously"
+msgstr "Chci odeslat anonymně"
+
+#: src/Api/Representation/CollectingFormRepresentation.php:277
+msgid "Email me my submission"
+msgstr "Zaslat mi můj příspěvek e-mailem"
+
+#: src/Api/Adapter/CollectingFormAdapter.php:56
+msgid "A collecting form must be assigned a site on creation."
+msgstr "Sběrnému formuláři musí být při vytvoření přiřazen web."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:203
+msgid "A property prompt must have a property."
+msgstr "Výzva typu vlastnost musí mít přiřazenu vlastnost."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:206
+msgid "A property prompt must have an input type."
+msgstr "Výzva typu vlastnost musí mít typ vstupu."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:211
+#: src/Api/Adapter/CollectingFormAdapter.php:232
+#: src/Api/Adapter/CollectingFormAdapter.php:245
+#: src/Api/Adapter/CollectingFormAdapter.php:258
+msgid "A custom_vocab input type must have a custom vocab."
+msgstr "Typ vstupu custom_vocab musí mít vybraný vlastní slovník."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:216
+msgid "A media prompt must have text."
+msgstr "Výzva typu médium musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:219
+msgid "A media prompt must have a media type."
+msgstr "Výzva typu médium musí mít typ média."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:224
+msgid "An input prompt must have text."
+msgstr "Vstupní výzva musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:227
+msgid "An input prompt must have an input type."
+msgstr "Vstupní výzva musí mít typ vstupu."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:237
+msgid "A user_private prompt must have text."
+msgstr "Výzva typu user_private musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:240
+msgid "A user_private prompt must have an input type."
+msgstr "Výzva typu user_private musí mít typ vstupu."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:250
+msgid "A user_public prompt must have text."
+msgstr "Výzva typu user_public musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:253
+msgid "A user_public prompt must have an input type."
+msgstr "Výzva typu user_public musí mít typ vstupu."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:263
+msgid "A user_name prompt must have text."
+msgstr "Výzva typu user_name musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:268
+msgid "A user_email prompt must have text."
+msgstr "Výzva typu user_email musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:273
+msgid "A html prompt must have text."
+msgstr "Výzva typu html musí obsahovat text."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:277
+msgid "Prompts must have a type."
+msgstr "Výzvy musí mít určený typ."
+
+#: src/Api/Adapter/CollectingFormAdapter.php:289
+msgid "Invalid anonymity type."
+msgstr "Neplatný typ anonymity."
+
+#: src/Api/Adapter/CollectingItemAdapter.php:132
+msgid "A collecting item must be assigned an item on creation."
+msgstr "Položce sběru musí být při vytvoření přiřazena položka."
+
+#: src/Api/Adapter/CollectingItemAdapter.php:135
+msgid "A collecting item must be assigned a form on creation."
+msgstr "Položce sběru musí být při vytvoření přiřazen formulář."
+
+#: src/Api/Adapter/CollectingItemAdapter.php:139
+msgid "A collecting input must be assigned a prompt on creation."
+msgstr "Vstupu sběru musí být při vytvoření přiřazena výzva."
+
+#: src/Site/BlockLayout/Collecting.php:18 config/module.config.php:80
+#: Module.php:190
+msgid "Collecting"
+msgstr "Sběr příspěvků"
+
+#: src/Controller/SiteAdmin/FormController.php:104
+msgid "Collecting form successfully updated"
+msgstr "Sběrný formulář byl úspěšně aktualizován"
+
+#: src/Controller/SiteAdmin/FormController.php:105
+msgid "Collecting form successfully created"
+msgstr "Sběrný formulář byl úspěšně vytvořen"
+
+#: src/Controller/SiteAdmin/FormController.php:139
+msgid "Collecting form successfully deleted"
+msgstr "Sběrný formulář byl úspěšně smazán"
+
+#: src/Controller/SiteAdmin/ItemController.php:80
+msgid "Statuses successfully updated"
+msgstr "Stavy byly úspěšně aktualizovány"
+
+#: src/Form/CollectingForm.php:28
+msgid "Assign all items created by this form to this item set."
+msgstr ""
+"Přiřadí všechny položky vytvořené tímto formulářem do této sady položek."
+
+#: src/Form/CollectingForm.php:29
+msgid "Select Item Set..."
+msgstr "Vyberte sadu položek..."
+
+#: src/Form/CollectingForm.php:39
+msgid "Anonymity type"
+msgstr "Typ anonymity"
+
+#: src/Form/CollectingForm.php:40
+msgid ""
+"Control how to treat “User Public” and “User Name” input on public pages."
+msgstr ""
+"Určuje, jak na veřejných stránkách nakládat se vstupy „Veřejný údaj "
+"uživatele“ a „Jméno uživatele“."
+
+#: src/Form/CollectingForm.php:48
+msgid "Success text"
+msgstr "Text po úspěšném odeslání"
+
+#: src/Form/CollectingForm.php:49
+msgid "Display this text after a user successfully submits a form."
+msgstr "Zobrazí tento text poté, co uživatel úspěšně odešle formulář."
+
+#: src/Form/CollectingForm.php:60
+msgid "Email text"
+msgstr "Text e-mailu"
+
+#: src/Form/CollectingForm.php:61
+msgid "Begin all submission emails with this text."
+msgstr "Tímto textem budou začínat všechny e-maily s potvrzením odeslání."
+
+#: src/Form/CollectingForm.php:72
+msgid "Use default site assignments"
+msgstr "Použít výchozí přiřazení k webům"
+
+#: src/Form/CollectingForm.php:73
+msgid ""
+"Check this to use default site assignments for collected items. If not "
+"checked, all items created by this form are assigned to this site only."
+msgstr ""
+"Zaškrtnutím použijete výchozí přiřazení k webům pro shromážděné položky. "
+"Pokud není zaškrtnuto, budou všechny položky vytvořené tímto formulářem "
+"přiřazeny pouze k tomuto webu."
+
+#: src/MediaType/UploadMultiple.php:20
+msgid "Upload Multiple"
+msgstr "Nahrát více souborů"
+
+#: src/MediaType/Upload.php:20
+msgid "Upload One"
+msgstr "Nahrát jeden soubor"
+
+#: src/Entity/CollectingPrompt.php:101
+msgid "Item Property"
+msgstr "Vlastnost položky"
+
+#: src/Entity/CollectingPrompt.php:102
+msgid "Item Media"
+msgstr "Médium položky"
+
+#: src/Entity/CollectingPrompt.php:103
+msgid "Item Supplementary"
+msgstr "Doplňující údaj položky"
+
+#: src/Entity/CollectingPrompt.php:104
+msgid "User Name"
+msgstr "Jméno uživatele"
+
+#: src/Entity/CollectingPrompt.php:105
+msgid "User Email"
+msgstr "E-mail uživatele"
+
+#: src/Entity/CollectingPrompt.php:106
+msgid "User Private"
+msgstr "Soukromý údaj uživatele"
+
+#: src/Entity/CollectingPrompt.php:107
+msgid "User Public"
+msgstr "Veřejný údaj uživatele"
+
+#: src/Entity/CollectingPrompt.php:115
+msgid "Text box (one line)"
+msgstr "Textové pole (jednořádkové)"
+
+#: src/Entity/CollectingPrompt.php:116
+msgid "Text box (multiple line)"
+msgstr "Textové pole (víceřádkové)"
+
+#: src/Entity/CollectingPrompt.php:117
+msgid "Select menu"
+msgstr "Rozbalovací nabídka"
+
+#: src/Entity/CollectingPrompt.php:118
+msgid "Item resource"
+msgstr "Zdroj položky"
+
+#: src/Entity/CollectingPrompt.php:121
+msgid "Numeric timestamp"
+msgstr "Číselné časové razítko"
+
+#: src/Entity/CollectingPrompt.php:122
+msgid "Numeric interval"
+msgstr "Číselný interval"
+
+#: src/Entity/CollectingPrompt.php:123
+msgid "Numeric duration"
+msgstr "Číselná doba trvání"
+
+#: src/Entity/CollectingPrompt.php:124
+msgid "Numeric integer"
+msgstr "Celé číslo"
+
+#: src/Entity/CollectingForm.php:95
+msgid "User sets own anonymity"
+msgstr "Uživatel si nastaví vlastní anonymitu"
+
+#: src/Entity/CollectingForm.php:96
+msgid "“User Public” and “User Name” inputs are publicly visible"
+msgstr ""
+"Vstupy „Veřejný údaj uživatele“ a „Jméno uživatele“ jsou veřejně viditelné"
+
+#: src/Entity/CollectingForm.php:97
+msgid "“User Public” and “User Name” inputs are private"
+msgstr "Vstupy „Veřejný údaj uživatele“ a „Jméno uživatele“ jsou soukromé"
+
+#: config/module.config.php:110
+msgid "Form Information"
+msgstr "Informace o formuláři"
+
+#: config/module.config.php:116
+msgid "Collected Items"
+msgstr "Shromážděné položky"
+
+#: Module.php:199
+msgid "Terms of service"
+msgstr "Podmínky použití"
+
+#: Module.php:200
+msgid ""
+"Enter the terms of service (TOS) for users who submit content to this site."
+msgstr ""
+"Zadejte podmínky použití (TOS) pro uživatele, kteří na tento web odesílají "
+"obsah."
+
+#: Module.php:211
+msgid "Terms of service URL"
+msgstr "URL podmínek použití"
+
+#: Module.php:212
+msgid ""
+"Enter the URL to the terms of service (TOS) for users who submit content to "
+"this site."
+msgstr ""
+"Zadejte URL adresu podmínek použití (TOS) pro uživatele, kteří na tento web "
+"odesílají obsah."
+
+#: Module.php:223
+msgid "Submission email address"
+msgstr "E-mailová adresa pro odesílání příspěvků"
+
+#: Module.php:224
+msgid "Enter an email address from which user submission emails will be sent."
+msgstr ""
+"Zadejte e-mailovou adresu, ze které budou uživatelům odesílány e-maily s "
+"jejich příspěvky."
+
+#: Module.php:235
+msgid "Notification email address"
+msgstr "E-mailová adresa pro oznámení"
+
+#: Module.php:236
+msgid ""
+"Enter an email address to which admin notification emails will be sent."
+msgstr ""
+"Zadejte e-mailovou adresu, na kterou budou správcům odesílána e-mailová "
+"oznámení."
+
+#: Module.php:247
+msgid "Hide collected data"
+msgstr "Skrýt shromážděná data"
+
+#: Module.php:248
+msgid "Hide the link to and prevent direct linking to collected data."
+msgstr "Skryje odkaz na shromážděná data a zabrání přímému odkazování na ně."

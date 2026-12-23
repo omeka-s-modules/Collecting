@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-18 14:11-0400\n"
+"POT-Creation-Date: 2026-12-23 17:01-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
 "Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2023\n"
 "Language-Team: Italian (https://app.transifex.com/omeka/teams/14184/it/)\n"
@@ -27,12 +27,12 @@ msgstr ""
 msgid "Click here to view the collected data."
 msgstr "Clicca qui per visualizzare i dati raccolti"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:299
+#: src/Api/Representation/CollectingFormRepresentation.php:298
 #, php-format
 msgid "I accept the %s"
 msgstr "Accetto %s"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:302
+#: src/Api/Representation/CollectingFormRepresentation.php:301
 msgid "Terms of Service"
 msgstr "Condizioni d'utilizzo"
 
@@ -175,7 +175,7 @@ msgid "This form has no prompts."
 msgstr "Questo modulo non ha suggerimenti"
 
 #: view/collecting/site-admin/item/index.phtml:16
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Needs review"
 msgstr "Necessita revisione"
 
@@ -188,23 +188,23 @@ msgid "Reviewed: private"
 msgstr "Revisione: privata"
 
 #: view/collecting/site-admin/item/index.phtml:29
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Reviewed"
 msgstr "Revisionato"
 
-#: view/collecting/site-admin/item/index.phtml:41
+#: view/collecting/site-admin/item/index.phtml:42
 msgid "Update statuses"
 msgstr "Aggiornare lo stato"
 
-#: view/collecting/site-admin/item/index.phtml:50
+#: view/collecting/site-admin/item/index.phtml:51
 msgid "Reviewed By"
 msgstr "Revisionato da"
 
-#: view/collecting/site-admin/item/index.phtml:71
+#: view/collecting/site-admin/item/index.phtml:72
 msgid "[not reviewed]"
 msgstr "[non controllato]"
 
-#: view/collecting/site-admin/item/index.phtml:96
+#: view/collecting/site-admin/item/index.phtml:97
 msgid "No items found."
 msgstr "Nessun contenuto trovato."
 
@@ -287,11 +287,11 @@ msgstr "Citazione pubblica"
 msgid "Please choose one..."
 msgstr "Selezionare una risposta"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:268
+#: src/Api/Representation/CollectingFormRepresentation.php:267
 msgid "I want to submit anonymously"
 msgstr "Voglio inviare in forma anonima"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:278
+#: src/Api/Representation/CollectingFormRepresentation.php:277
 msgid "Email me my submission"
 msgstr "Mandami la mia presentazione"
 
@@ -402,7 +402,7 @@ msgstr "Modulo di raccolta creato correttamente"
 msgid "Collecting form successfully deleted"
 msgstr "Modulo di raccolta eliminato correttamente"
 
-#: src/Controller/SiteAdmin/ItemController.php:71
+#: src/Controller/SiteAdmin/ItemController.php:80
 msgid "Statuses successfully updated"
 msgstr "Gli status sono stati aggiornati correttamente"
 

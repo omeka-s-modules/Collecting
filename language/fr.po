@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-18 14:11-0400\n"
+"POT-Creation-Date: 2026-12-23 17:01-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
 "Last-Translator: Cécile Joyet, 2025\n"
 "Language-Team: French (https://app.transifex.com/omeka/teams/14184/fr/)\n"
@@ -28,12 +28,12 @@ msgstr ""
 msgid "Click here to view the collected data."
 msgstr "Cliquer ici pour voir les données collectées."
 
-#: src/Api/Representation/CollectingFormRepresentation.php:299
+#: src/Api/Representation/CollectingFormRepresentation.php:298
 #, php-format
 msgid "I accept the %s"
 msgstr "J'accepte les %s"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:302
+#: src/Api/Representation/CollectingFormRepresentation.php:301
 msgid "Terms of Service"
 msgstr "Conditions d'utilisation"
 
@@ -178,7 +178,7 @@ msgid "This form has no prompts."
 msgstr "Ce formulaire ne dispose d’aucune entrée."
 
 #: view/collecting/site-admin/item/index.phtml:16
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Needs review"
 msgstr "À réviser"
 
@@ -191,23 +191,23 @@ msgid "Reviewed: private"
 msgstr "Révisé : privé"
 
 #: view/collecting/site-admin/item/index.phtml:29
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Reviewed"
 msgstr "Révisé"
 
-#: view/collecting/site-admin/item/index.phtml:41
+#: view/collecting/site-admin/item/index.phtml:42
 msgid "Update statuses"
 msgstr "Mettre à jour les statuts"
 
-#: view/collecting/site-admin/item/index.phtml:50
+#: view/collecting/site-admin/item/index.phtml:51
 msgid "Reviewed By"
 msgstr "Révisé par"
 
-#: view/collecting/site-admin/item/index.phtml:71
+#: view/collecting/site-admin/item/index.phtml:72
 msgid "[not reviewed]"
 msgstr "[non vérifié]"
 
-#: view/collecting/site-admin/item/index.phtml:96
+#: view/collecting/site-admin/item/index.phtml:97
 msgid "No items found."
 msgstr "Aucun contenu trouvé."
 
@@ -290,11 +290,11 @@ msgstr "Citation publique"
 msgid "Please choose one..."
 msgstr "Merci de choisir…"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:268
+#: src/Api/Representation/CollectingFormRepresentation.php:267
 msgid "I want to submit anonymously"
 msgstr "Je veux déposer anonymement"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:278
+#: src/Api/Representation/CollectingFormRepresentation.php:277
 msgid "Email me my submission"
 msgstr "M’envoyer le dépôt par mail"
 
@@ -403,7 +403,7 @@ msgstr "Formulaire de collecte créé avec succès"
 msgid "Collecting form successfully deleted"
 msgstr "Formulaire de collecte supprimé avec succès"
 
-#: src/Controller/SiteAdmin/ItemController.php:71
+#: src/Controller/SiteAdmin/ItemController.php:80
 msgid "Statuses successfully updated"
 msgstr "Mise à jour des statuts effectuée"
 

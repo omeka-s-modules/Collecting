@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-18 14:11-0400\n"
+"POT-Creation-Date: 2026-12-23 17:01-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
 "Last-Translator: Hong Zhang <zhangh@unlv.nevada.edu>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/omeka/teams/14184/zh_CN/)\n"
@@ -25,12 +25,12 @@ msgstr ""
 msgid "Click here to view the collected data."
 msgstr "点击此处查看收集到的数据。"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:299
+#: src/Api/Representation/CollectingFormRepresentation.php:298
 #, php-format
 msgid "I accept the %s"
 msgstr "我接受%s"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:302
+#: src/Api/Representation/CollectingFormRepresentation.php:301
 msgid "Terms of Service"
 msgstr "服务条款"
 
@@ -173,7 +173,7 @@ msgid "This form has no prompts."
 msgstr "该表单没有提示符。"
 
 #: view/collecting/site-admin/item/index.phtml:16
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Needs review"
 msgstr "需要审核"
 
@@ -186,23 +186,23 @@ msgid "Reviewed: private"
 msgstr "已审核：私密的"
 
 #: view/collecting/site-admin/item/index.phtml:29
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Reviewed"
 msgstr "已审核"
 
-#: view/collecting/site-admin/item/index.phtml:41
+#: view/collecting/site-admin/item/index.phtml:42
 msgid "Update statuses"
 msgstr "更新状态"
 
-#: view/collecting/site-admin/item/index.phtml:50
+#: view/collecting/site-admin/item/index.phtml:51
 msgid "Reviewed By"
 msgstr "审核者："
 
-#: view/collecting/site-admin/item/index.phtml:71
+#: view/collecting/site-admin/item/index.phtml:72
 msgid "[not reviewed]"
 msgstr "【未审核】"
 
-#: view/collecting/site-admin/item/index.phtml:96
+#: view/collecting/site-admin/item/index.phtml:97
 msgid "No items found."
 msgstr "没有找到任何条目。"
 
@@ -283,11 +283,11 @@ msgstr "公开引用"
 msgid "Please choose one..."
 msgstr "请选择一个 ......"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:268
+#: src/Api/Representation/CollectingFormRepresentation.php:267
 msgid "I want to submit anonymously"
 msgstr "我希望匿名提交"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:278
+#: src/Api/Representation/CollectingFormRepresentation.php:277
 msgid "Email me my submission"
 msgstr "把我提交的东西电邮给我"
 
@@ -391,7 +391,7 @@ msgstr "收藏表单已成功创建"
 msgid "Collecting form successfully deleted"
 msgstr "收藏表单已成功删除"
 
-#: src/Controller/SiteAdmin/ItemController.php:71
+#: src/Controller/SiteAdmin/ItemController.php:80
 msgid "Statuses successfully updated"
 msgstr "状态已成功更新"
 

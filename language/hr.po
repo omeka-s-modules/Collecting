@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-18 14:11-0400\n"
+"POT-Creation-Date: 2026-12-23 17:01-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
 "Last-Translator: Josip Ilic <josip.ilic@ericsson.com>, 2021\n"
 "Language-Team: Croatian (https://app.transifex.com/omeka/teams/14184/hr/)\n"
@@ -26,12 +26,12 @@ msgstr ""
 msgid "Click here to view the collected data."
 msgstr "Kliknite ovdje da biste vidjeli prikupljene podatke."
 
-#: src/Api/Representation/CollectingFormRepresentation.php:299
+#: src/Api/Representation/CollectingFormRepresentation.php:298
 #, php-format
 msgid "I accept the %s"
 msgstr "Prihvaćam %s"
 
-#: src/Api/Representation/CollectingFormRepresentation.php:302
+#: src/Api/Representation/CollectingFormRepresentation.php:301
 msgid "Terms of Service"
 msgstr "Uvjeti Pružanja Usluge"
 
@@ -176,7 +176,7 @@ msgid "This form has no prompts."
 msgstr "Ovaj obrazac nema upita."
 
 #: view/collecting/site-admin/item/index.phtml:16
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Needs review"
 msgstr "Treba pregled"
 
@@ -189,23 +189,23 @@ msgid "Reviewed: private"
 msgstr "Pregledano: privatno"
 
 #: view/collecting/site-admin/item/index.phtml:29
-#: view/collecting/site-admin/item/index.phtml:76
+#: view/collecting/site-admin/item/index.phtml:77
 msgid "Reviewed"
 msgstr "Pregledano"
 
-#: view/collecting/site-admin/item/index.phtml:41
+#: view/collecting/site-admin/item/index.phtml:42
 msgid "Update statuses"
 msgstr "Ažuriraj statuse"
 
-#: view/collecting/site-admin/item/index.phtml:50
+#: view/collecting/site-admin/item/index.phtml:51
 msgid "Reviewed By"
 msgstr "Pregledao"
 
-#: view/collecting/site-admin/item/index.phtml:71
+#: view/collecting/site-admin/item/index.phtml:72
 msgid "[not reviewed]"
 msgstr "[nije pregledano]"
 
-#: view/collecting/site-admin/item/index.phtml:96
+#: view/collecting/site-admin/item/index.phtml:97
 msgid "No items found."
 msgstr "Nema pronađenih predmeta."
 
@@ -288,11 +288,11 @@ msgstr "Javni citat"
 msgid "Please choose one..."
 msgstr "Molimo vas da izaberete jedan..."
 
-#: src/Api/Representation/CollectingFormRepresentation.php:268
+#: src/Api/Representation/CollectingFormRepresentation.php:267
 msgid "I want to submit anonymously"
 msgstr "Želim predati anonimno."
 
-#: src/Api/Representation/CollectingFormRepresentation.php:278
+#: src/Api/Representation/CollectingFormRepresentation.php:277
 msgid "Email me my submission"
 msgstr "E-mailiraj mi moju predaju"
 
@@ -405,7 +405,7 @@ msgstr "Obrazac za prikupljenje uspješno stvoren"
 msgid "Collecting form successfully deleted"
 msgstr "Obrazac za prikupljanje uspješno izbrisan"
 
-#: src/Controller/SiteAdmin/ItemController.php:71
+#: src/Controller/SiteAdmin/ItemController.php:80
 msgid "Statuses successfully updated"
 msgstr "Statusi uspješno ažurirani"
 
