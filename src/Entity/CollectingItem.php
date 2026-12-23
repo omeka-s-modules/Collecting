@@ -230,13 +230,15 @@ class CollectingItem extends AbstractEntity
     }
 
     /**
-     * Proxy for self::getCollectingUser()
+     * Get the Omeka user who submitted this item, or null when the submitter
+     * was not signed in.
      *
-     * Needed for the OwnsEntityAssertion ACL assertion.
+     * Needed for the OwnsEntityAssertion ACL assertion, which compares the
+     * owner's ID with the signed-in Omeka user's ID.
      */
     public function getOwner()
     {
-        return $this->collectingUser;
+        return $this->collectingUser->getUser();
     }
 
     /**

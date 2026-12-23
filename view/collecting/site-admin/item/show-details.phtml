@@ -1,5 +1,5 @@
 <div class="resource-details">
-    <h3><?php echo $cItem->item()->displayTitle(); ?></h3>
+    <h3><?php echo $this->escapeHtml($cItem->item()->displayTitle()); ?></h3>
     <div class="meta-group">
         <h4><?php echo $this->translate('Media'); ?></h4>
         <?php foreach ($cItem->item()->media() as $media): ?>
@@ -16,14 +16,14 @@
         <h4><?php echo $this->translate('User name'); ?></h4>
         <div class="value"><?php
         $name = $cItem->displayUserName();
-        echo null === $name ? $this->translate('[not asked]') : $name;
+        echo null === $name ? $this->translate('[not asked]') : $this->escapeHtml($name);
         ?></div>
     </div>
     <div class="meta-group">
         <h4><?php echo $this->translate('User email'); ?></h4>
         <div class="value"><?php
         $email = $cItem->displayUserEmail();
-        echo null === $email ? $this->translate('[not asked]') : $email;
+        echo null === $email ? $this->translate('[not asked]') : $this->escapeHtml($email);
         ?></div>
     </div>
     <div class="meta-group">

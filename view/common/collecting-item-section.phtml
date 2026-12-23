@@ -36,14 +36,14 @@
             <dt><?php echo $this->translate('User name'); ?></dt>
             <dd class="value"><?php
             $name = $cItem->displayUserName();
-            echo null === $name ? $this->translate('[not asked]') : $name;
+            echo null === $name ? $this->translate('[not asked]') : $this->escapeHtml($name);
             ?></dd>
         </div>
         <div class="property">
             <dt><?php echo $this->translate('User email'); ?></dt>
             <dd class="value"><?php
             $email = $cItem->displayUserEmail();
-            echo null === $email ? $this->translate('[not asked]') : $email;
+            echo null === $email ? $this->translate('[not asked]') : $this->escapeHtml($email);
             ?></dd>
         </div>
         <div class="property">

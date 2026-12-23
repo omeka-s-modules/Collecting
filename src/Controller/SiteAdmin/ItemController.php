@@ -1,6 +1,7 @@
 <?php
 namespace Collecting\Controller\SiteAdmin;
 
+use Laminas\Form\Form;
 use Laminas\View\Model\ViewModel;
 use Laminas\Mvc\Controller\AbstractActionController;
 
@@ -21,6 +22,8 @@ class ItemController extends AbstractActionController
         $view->setVariable('site', $site);
         $view->setVariable('cForm', $cForm);
         $view->setVariable('cItems', $cItems);
+        // This form holds only the token that "Update statuses" sends.
+        $view->setVariable('form', $this->getForm(Form::class));
         return $view;
     }
 
@@ -37,6 +40,12 @@ class ItemController extends AbstractActionController
 
     public function updateStatusesAction()
     {
+        $form = $this->getForm(Form::class);
+        $form->setData($this->params()->fromPost());
+        if (!$form->isValid()) {
+            $this->messenger()->addFormErrors($form);
+            return $this->redirect()->toRoute(null, ['action' => 'index'], true);
+        }
         $statuses = $this->params()->fromPost('statuses', []);
         foreach ($statuses as $cItemId => $status) {
             $cItem = $this->api()->read('collecting_items', $cItemId)->getContent();

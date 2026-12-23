@@ -29,7 +29,12 @@ class Html implements MediaTypeInterface
     public function itemData(array $itemData, $postedPrompt,
         CollectingPromptRepresentation $prompt
     ) {
-        $html = trim($postedPrompt);
+        // Always purify a visitor's markup. Omeka purifies HTML media only
+        // while the "Use HTMLPurifier" setting is on, and that setting is for
+        // the markup of signed-in users.
+        $config = $prompt->getServiceLocator()->get('Omeka\HtmlPurifier')->getConfig();
+        $purifier = new \HTMLPurifier($config);
+        $html = trim($purifier->purify($postedPrompt));
         if ($prompt->required()
             || (!$prompt->required() && '' !== $html)
         ) {

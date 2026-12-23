@@ -122,6 +122,7 @@ class CollectingFormRepresentation extends AbstractEntityRepresentation
             return $this->form; // build the form object only once
         }
         $url = $this->getViewHelper('Url');
+        $escape = $this->getViewHelper('escapeHtml');
         $collecting = $this->getViewHelper('collecting');
         $mediaTypes = $this->getServiceLocator()->get('Collecting\MediaTypeManager');
         $api = $this->getServiceLocator()->get('Omeka\ApiManager');
@@ -296,7 +297,7 @@ class CollectingFormRepresentation extends AbstractEntityRepresentation
                     'label' => sprintf(
                         $translator->translate('I accept the %s'),
                         sprintf(
-                            '<a href="' . $tosUrl . '" target="_blank" style="text-decoration: underline;">%s</a>',
+                            '<a href="' . $escape($tosUrl) . '" target="_blank" style="text-decoration: underline;">%s</a>',
                             $translator->translate('Terms of Service')
                         )
                     ),

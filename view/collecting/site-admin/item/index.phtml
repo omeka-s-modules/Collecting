@@ -35,6 +35,7 @@ echo $this->pageTitle(sprintf($this->translate('Collecting Form: “%s”'), $cF
 <?php if ($cItems): ?>
 
 <form method="post" action="<?php echo $this->escapeHtml($this->url('admin/site/slug/collecting/item/default', ['action' => 'update-statuses'], true)); ?>">
+<?php echo $this->formElement($form->get('form_csrf')); ?>
 
 <div id="page-actions">
     <?php if ($this->userIsAllowed('Omeka\Api\Adapter\ItemAdapter', 'update')): ?>

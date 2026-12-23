@@ -39,7 +39,7 @@ echo $this->pageTitle($this->translate('Collecting Forms'));
                 <?php endif; ?>
             </ul>
         </td>
-        <td><?php echo $ownerName; ?></td>
+        <td><?php echo $this->escapeHtml($ownerName); ?></td>
     </tr>
     <?php endforeach; ?>
     </tbody>
